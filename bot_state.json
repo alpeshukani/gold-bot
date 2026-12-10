@@ -1,20 +1,11 @@
 {
-  "equity": 109.01952872196068,
-  "pos": {
-    "side": "LONG",
-    "entry_px": 3801.42412872,
-    "qty": 71,
-    "sl": 3724.632,
-    "atr_entry": 38.39628271680053,
-    "best": 3801.424,
-    "entry_fee": 0.026990111313912,
-    "time": "2026-12-10 00:05 UTC"
-  },
+  "equity": 103.51314265532675,
+  "pos": null,
   "pending": 0,
-  "last_bar": 1796889600,
-  "trades": 2,
-  "last_run": "2026-12-10 15:05 UTC",
-  "last_price": 3736.976,
+  "last_bar": 1796904000,
+  "trades": 3,
+  "last_run": "2026-12-10 16:06 UTC",
+  "last_price": 3735.849,
   "mode": "PAPER",
   "last_heartbeat": "2026-12-10"
 }
