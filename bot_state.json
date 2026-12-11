@@ -4,17 +4,17 @@
     "side": "SHORT",
     "entry_px": 3687.58069806,
     "qty": 70,
-    "sl": 3777.955,
+    "sl": 3722.484,
     "atr_entry": 45.18708140358167,
-    "best": 3687.581,
+    "best": 3632.11,
     "entry_fee": 0.02581306488642,
     "time": "2026-12-10 20:05 UTC"
   },
   "pending": 0,
-  "last_bar": 1796932800,
+  "last_bar": 1796947200,
   "trades": 3,
-  "last_run": "2026-12-11 03:18 UTC",
-  "last_price": 3638.509,
+  "last_run": "2026-12-11 04:05 UTC",
+  "last_price": 3631.244,
   "mode": "PAPER",
   "last_heartbeat": "2026-12-11"
 }
