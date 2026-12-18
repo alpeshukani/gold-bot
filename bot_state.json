@@ -2,10 +2,10 @@
   "equity": 94.50819772677059,
   "pos": null,
   "pending": 0,
-  "last_bar": 1797523200,
+  "last_bar": 1797537600,
   "trades": 6,
-  "last_run": "2026-12-17 23:05 UTC",
-  "last_price": 3683.184,
+  "last_run": "2026-12-18 00:06 UTC",
+  "last_price": 3680.901,
   "mode": "PAPER",
   "last_heartbeat": "2026-12-17"
 }
